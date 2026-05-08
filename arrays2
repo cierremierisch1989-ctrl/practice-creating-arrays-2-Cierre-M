@@ -1,0 +1,16 @@
+// Task 1: Create an array of 7 slots and fill with "Hello"
+let greetings = new Array(7).fill("Hello");
+console.log(greetings);
+
+// Task 2: Fill part of the array with a different value
+greetings.fill("Hi", 0, 3);
+console.log(greetings);
+
+// Task 3: Create a new array of 5 and populate with a for loop
+let numbers = new Array(5);
+
+for (let i = 0; i < numbers.length; i++) {
+  numbers[i] = i * 10;
+}
+
+console.log(numbers);
